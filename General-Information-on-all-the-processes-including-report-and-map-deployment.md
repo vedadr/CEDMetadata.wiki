@@ -10,15 +10,17 @@
 9. See the report on the website (localhost)
 
 # Reports on staging testing machine
------Staging machine---- Testing machine before the final deployment (another virtual machine)
-9a. From the local computer where you have already detached the sql database (or you can also detach it from the virtual machine), upload the mdf files (sql database) to google drive (for now)
-9b. Download it to the staging machine and attach the downloaded database
-9c. Pull the xml file on staging machine
-9d. Restart the IIS on staging machine 
-9e. See the staging website
--------------------------------------------
+
+_Staging machine: Testing machine before the final deployment (another virtual machine)_
+
+1. From the local computer where you have already detached the sql database (or you can also detach it from the virtual machine), upload the mdf files (sql database) to google drive (for now)
+1. Download it to the staging machine and attach the downloaded database
+1. Pull the xml file on staging machine
+1. Restart the IIS on staging machine 
+1. See the staging website
+
 # Creating maps
-###maps###
+
 10. Download data as csv (dont forget to put &Guid=1 in the end of the url to get guids downloaded instead of variable names)
 11. Zip each csv file
 12. Upload it to the app.geobuffer.com
