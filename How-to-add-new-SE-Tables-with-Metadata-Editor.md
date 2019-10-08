@@ -1,5 +1,5 @@
 1. Select all the original tables you want to use.
-2. Go to Tools - Export - Export as Census File Doc
+2. Go to Tools - Export - Export Selected Tables as SE Census Doc
 3. File path: file_path/name-of-file.txt
 4. Start table from: 1 (or whatever you'd like)
 5. Open your txt file in editor (ConText or Notepad++)
@@ -14,6 +14,6 @@
 14. Copy to Clipboard
 15. Open the xml file
 16. Find the survey dataset where you want to add these tables
-17. Add it under the tables node, But dont forget to close the tables node
+17. Add it under the tables node, but dont forget to close the tables node
 17. Save it.
 Open it in census Metadata editor
